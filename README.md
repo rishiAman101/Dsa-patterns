@@ -7,12 +7,14 @@ I am solving pratyush's sheet of ds algos
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rishiAman101/Dsa-patterns/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/rishiAman101/Dsa-patterns/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rishiAman101/Dsa-patterns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishiAman101/Dsa-patterns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishiAman101/Dsa-patterns/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rishiAman101/Dsa-patterns/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rishiAman101/Dsa-patterns/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishiAman101/Dsa-patterns/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishiAman101/Dsa-patterns/tree/master/0977-squares-of-a-sorted-array) |
@@ -27,5 +29,6 @@ I am solving pratyush's sheet of ds algos
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rishiAman101/Dsa-patterns/tree/master/0015-3sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishiAman101/Dsa-patterns/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
